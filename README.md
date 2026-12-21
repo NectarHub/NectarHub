@@ -36,12 +36,13 @@ Building with Python and web technologies. Exploring AI/ML and continuously lear
 - **Project 2:** Coming soon
 - **Project 3:** Coming soon
 
-### 📊 GitHub Stats
 
+### 🔥 GitHub Contribution Streak
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=NectarHub&show_icons=true&theme=tokyonight)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=react&hide_border=true" alt="GitHub Streak Stats" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
 
 ### 🤝 Connect With Me
 
