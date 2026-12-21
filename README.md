@@ -15,38 +15,22 @@ Building with Python and web technologies. Exploring AI/ML and continuously lear
 - 🚀 Passionate about turning ideas into reality
 
 
-## 🛠️ Tech Stack & Tools
+## Tech Stack & Tools
 
-### 💻 Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,js,ts" />
-</p>
+| Category | Technologies |
+|---|---|
+| **Programming Languages** | <img src="https://skillicons.dev/icons?i=python,java,js,ts" /> |
+| **Frontend Development** | <img src="https://skillicons.dev/icons?i=html,css,react,nextjs" /> |
+| **Backend Development** | <img src="https://skillicons.dev/icons?i=flask,nodejs,express,spring" /> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb" /> |
+| **Development Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" /> |
 
-### 🎨 Frontend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs" />
-</p>
-
-### ⚙️ Backend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=flask,nodejs,express,spring" />
-</p>
-
-### 🗄️ Databases
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb" />
-</p>
+**Currently Exploring:** Artificial Intelligence · Machine Learning · NLP
 
 
-### 🌱 Currently Exploring
-- Artificial Intelligence & Machine Learning
-- Natural Language Processing (NLP)
-- AI-powered applications
+## Projects
 
-
-## 🚀 Projects
-
-### 🔨 Currently Working On
+### Currently Working On
 
 | Project | Description | Status |
 |---|---|---|
@@ -76,25 +60,11 @@ Building with Python and web technologies. Exploring AI/ML and continuously lear
 </p>
 
 
-### 🤝 Connect With Me
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/wut-yi-kyaw-1b0859317/)
-- 🌐 Portfolio: Coming soon
-
-
 ## 🤝 Let's Connect
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/wut-yi-kyaw-1b0859317/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:wutyikyaw.2002@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="#">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-</p>
+- 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/wut-yi-kyaw-1b0859317/)
+- 📧 **Email:** [wutyikyaw.2002@gmail.com](mailto:wutyikyaw.2002@gmail.com)
+- 🌐 **Portfolio:** Coming soon
 ---
 
 ### 💡 Feel free to explore my projects and connect with me!
