@@ -19,11 +19,11 @@ Building with Python and web technologies. Exploring AI/ML and continuously lear
 
 | Category | Technologies |
 |---|---|
-| **Programming Languages** | <img src="https://skillicons.dev/icons?i=python,java,js,ts" /> |
-| **Frontend Development** | <img src="https://skillicons.dev/icons?i=html,css,react,nextjs" /> |
-| **Backend Development** | <img src="https://skillicons.dev/icons?i=flask,nodejs,express,spring" /> |
-| **Databases** | <img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb" /> |
-| **Development Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" /> |
+| **Programming Languages** | <img src="https://skillicons.dev/icons?i=python,java,js,ts&size=24" /> |
+| **Frontend Development** | <img src="https://skillicons.dev/icons?i=html,css,react,nextjs&size=24" /> |
+| **Backend Development** | <img src="https://skillicons.dev/icons?i=flask,nodejs,express,spring&size=24" /> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb&size=24" /> |
+
 
 **Currently Exploring:** Artificial Intelligence · Machine Learning · NLP
 
