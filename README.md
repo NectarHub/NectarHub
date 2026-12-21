@@ -69,4 +69,3 @@ Building with Python and web technologies. Exploring AI/ML and continuously lear
 
 ### 💡 Feel free to explore my projects and connect with me!
 
-*From logic to launch.*
