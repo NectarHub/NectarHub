@@ -14,23 +14,41 @@ Building with Python and web technologies. Exploring AI/ML and continuously lear
 - 🌱 Continuously learning and building practical projects
 - 🚀 Passionate about turning ideas into reality
 
-### 🛠️ Tech Stack
 
-<!-- Add your technologies here -->
+## 🛠️ Tech Stack & Tools
 
-**Languages:** Python, JavaScript, TypeScript
+### 💻 Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,js,ts" />
+</p>
 
-**Frontend:** HTML, CSS, React, Next.js
+### 🎨 Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs" />
+</p>
 
-**Backend:** Flask, REST APIs
+### ⚙️ Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=flask,nodejs,express,spring" />
+</p>
 
-**Database:** MySQL, SQLite
+### 🗄️ Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite" />
+</p>
 
-**Tools:** Git, GitHub, VS Code
+### 🔧 Development Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+</p>
+
+### 🌱 Currently Exploring
+- Artificial Intelligence & Machine Learning
+- Natural Language Processing (NLP)
+- AI-powered applications
+
 
 ### 🚀 Featured Projects
-
-<!-- Add your project links and descriptions here -->
 
 - **Project 1:** Coming soon
 - **Project 2:** Coming soon
