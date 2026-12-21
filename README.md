@@ -40,7 +40,7 @@ Building with Python and web technologies. Exploring AI/ML and continuously lear
 ### 🔥 GitHub Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=react&hide_border=true" alt="GitHub Streak Stats" />
+  <img src="https://streak-stats.demolab.com?user=NectarHub&theme=react&hide_border=true" alt="GitHub Streak Stats" />
 </p>
 
 
